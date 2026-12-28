@@ -8,8 +8,8 @@
 <path d="M715 75L815 150" stroke="#a9c4bb" stroke-width="2.5" fill="none"/>
 <path d="M715 225L815 150" stroke="#d1482a" stroke-width="2.5" stroke-dasharray="5 7" fill="none"/>
 <circle class="move" r="5.5" fill="#14795f"><animateMotion path="M520 150L625 150L715 75L815 150" dur="3.2s" begin="0s" repeatCount="indefinite"/></circle>
-<circle class="move" r="5.5" fill="#14795f"><animateMotion path="M520 150L625 150L715 75L815 150" dur="3.2s" begin="1.6s" repeatCount="indefinite"/></circle>
-<circle class="move" r="5.5" fill="#d1482a"><animateMotion path="M520 150L625 150L715 225L765 187.5" dur="3.2s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle class="move" r="5.5" fill="#14795f"><animateMotion path="M520 150L625 150L715 75L815 150" dur="3.2s" begin="-1.6s" repeatCount="indefinite"/></circle>
+<circle class="move" r="5.5" fill="#d1482a"><animateMotion path="M520 150L625 150L715 225L765 187.5" dur="3.2s" begin="-2.4s" repeatCount="indefinite"/></circle>
 <polygon points="520.0,133.0 534.7,141.5 534.7,158.5 520.0,167.0 505.3,158.5 505.3,141.5" fill="#ffffff" stroke="#14795f" stroke-width="2.5" stroke-linejoin="round"/>
 <polygon points="625.0,120.0 651.0,135.0 651.0,165.0 625.0,180.0 599.0,165.0 599.0,135.0" fill="#ffffff" stroke="#14795f" stroke-width="2.5" stroke-linejoin="round"/>
 <polygon points="625.0,141.0 632.8,145.5 632.8,154.5 625.0,159.0 617.2,154.5 617.2,145.5" fill="#14795f"/>
