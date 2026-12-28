@@ -14,5 +14,4 @@ I'm a DevOps Manager at Imperva. I like building on Kubernetes: GitOps platforms
 
 ## Open source
 
-- **[exposed-instances-automation](https://github.com/yardenws/exposed-instances-automation)**: finds EC2 instances exposed to the internet across AWS accounts, has Claude analyze them, and asks a person in Slack whether to stop, escalate or dismiss. Runs on Lambda and Step Functions, deployed with Terraform.
 - **[helm-library-charts](https://github.com/yardenws/helm-library-charts)**: a hands-on exercise that teaches Helm library charts, with a guided terminal demo.
